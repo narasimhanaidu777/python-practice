@@ -1,0 +1,6 @@
+my_file = open("text.txt", "w")
+my_file.write("Hello, World!")
+my_file.close()
+my_file = open("text.txt", "r")
+print(my_file.read())
+my_file.close()
